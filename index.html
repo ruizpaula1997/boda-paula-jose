@@ -1,0 +1,654 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Paula & José</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600&family=Allura&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <!-- PANTALLA DE ACCESO -->
+
+    <div id="login-screen">
+
+        <div class="login-box">
+
+            <h1 class="login-title">
+                PAULA & JOSÉ
+            </h1>
+
+            <p class="login-text">
+
+                Introduce la contraseña
+                para acceder a nuestra página web
+
+            </p>
+
+            <input
+                type="password"
+                id="password"
+                placeholder="Contraseña">
+
+            <button onclick="comprobarPassword()">
+
+                ENTRAR
+
+            </button>
+
+            <p class="login-help">
+
+                La contraseña se encuentra en tu invitación.
+
+            </p>
+
+        </div>
+
+    </div>
+
+    <!-- WEB OCULTA HASTA INTRODUCIR LA CONTRASEÑA -->
+
+    <div id="main-site" style="display:none;">
+
+        <!-- 01 PORTADA -->
+
+        <section class="screen hero" id="inicio">
+
+            <div class="top-bar">
+                <span>P & J</span>
+            </div>
+
+            <div class="hero-content">
+
+                <p class="intro">
+                    ¡Nos casamos!
+                </p>
+
+                <h1>
+
+                    PAULA
+
+                    <span>&</span>
+
+                    JOSÉ
+
+                </h1>
+
+                <img
+                    src="img/01portada.png"
+                    alt="Mas de Sant Lleí"
+                    class="hero-illustration">
+
+                <p class="date">
+
+                    25 ABRIL 2027
+
+                </p>
+
+                <a href="#dia" class="outline-button">
+
+                    UNA HISTORIA QUE
+                    SIGUE ESCRIBIÉNDOSE
+
+                </a>
+
+                <div class="scroll-indicator">
+
+                    ↓
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+<!-- 02 EL GRAN DIA -->
+
+<section id="dia" class="screen">
+
+    <div class="top-bar">
+        <span>P & J</span>
+    </div>
+
+    <div class="section-header">
+
+        <h2>EL GRAN DÍA</h2>
+
+        <div class="line"></div>
+
+    </div>
+
+    <p class="lead">
+
+        Después de muchos momentos compartidos
+        llega uno muy especial.
+
+        <br><br>
+
+        Nos encantaría celebrarlo junto
+        a quienes han formado parte
+        de nuestro camino.
+
+    </p>
+
+    <div class="timeline">
+
+        <div class="timeline-row">
+            <span class="hour">12:00</span>
+            <span>Llegada</span>
+        </div>
+
+        <div class="timeline-row">
+            <span class="hour">12:30</span>
+            <span>Ceremonia</span>
+        </div>
+
+        <div class="timeline-row">
+            <span class="hour">13:30</span>
+            <span>Cóctel</span>
+        </div>
+
+        <div class="timeline-row">
+            <span class="hour">15:30</span>
+            <span>Banquete</span>
+        </div>
+
+        <div class="timeline-row">
+            <span class="hour">18:00</span>
+            <span>Fiesta</span>
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<!-- 03 EL LUGAR -->
+
+<section class="screen place" id="lugar">
+
+    <div class="top-bar">
+        <span>P & J</span>
+    </div>
+
+    <img
+        src="img/03fotomasia1.png"
+        alt=""
+        class="full-photo">
+
+    <div class="section-header">
+
+        <h2>EL LUGAR</h2>
+
+        <div class="line"></div>
+
+    </div>
+
+    <h3 class="place-name">
+
+        MAS DE SANT LLEÍ
+
+    </h3>
+
+    <p class="lead">
+
+        Un lugar con alma,
+        rodeado de naturaleza,
+        donde queremos vivir uno
+        de los días más especiales
+        de nuestra vida.
+
+    </p>
+
+    <img
+        src="img/03fotomasia2.jpg"
+        alt=""
+        class="secondary-photo">
+
+    <blockquote>
+
+        "A veces, la magia está en encontrar
+        el escenario perfecto para una historia."
+
+    </blockquote>
+
+</section>
+
+
+
+<!-- 04 COMO LLEGAR -->
+
+<section class="screen" id="llegar">
+
+    <div class="top-bar">
+        <span>P & J</span>
+    </div>
+
+    <div class="section-header">
+
+        <h2>CÓMO LLEGAR</h2>
+
+        <div class="line"></div>
+
+    </div>
+
+    <img
+        src="img/04fondomapa.png"
+        alt=""
+        class="map-background">
+
+    <div class="map-buttons">
+
+        <a
+href="https://www.google.com/maps/search/?api=1&query=Mas+de+Sant+Llei+Vilanova+del+Valles"
+target="_blank">
+
+ABRIR EN GOOGLE MAPS →
+
+</a>
+
+        <a
+href="https://maps.apple.com/?q=Mas+de+Sant+Llei"
+target="_blank">
+
+ABRIR EN APPLE MAPS →
+
+</a>
+
+        <a
+href="https://waze.com/ul?q=Mas%20de%20Sant%20Llei"
+target="_blank">
+
+ABRIR EN WAZE →
+
+</a>
+
+    </div>
+
+    <img
+    src="img/04camino.png"
+    alt=""
+    class="footer-art camino-art">
+
+</section>
+
+
+
+<!-- 05 INFORMACION -->
+
+<section class="screen" id="info">
+
+    <div class="top-bar">
+        <span>P & J</span>
+    </div>
+
+    <div class="section-header">
+
+        <h2>
+            INFORMACIÓN IMPORTANTE
+        </h2>
+
+        <div class="line"></div>
+
+    </div>
+
+    <div class="info-list">
+
+        <a href="#" id="openDressCode">
+
+            <img src="img/05percha.png" alt="">
+
+            <span>DRESS CODE</span>
+
+        </a>
+
+        <a href="#" id="openParking">
+
+            <img src="img/05coche.png" alt="">
+
+            <span>PARKING</span>
+
+        </a>
+
+        <a href="#" id="openAlergias">
+
+            <img src="img/05cubiertos.png" alt="">
+
+            <span>ALERGIAS E INTOLERANCIAS</span>
+
+        </a>
+
+        <a href="#" id="openMusica">
+
+            <img src="img/05musica.png" alt="">
+
+            <span>MÚSICA</span>
+
+        </a>
+
+    </div>
+
+</section>
+
+
+
+<!-- 06 CONFIRMACION -->
+
+<section class="screen" id="confirmacion">
+
+    <div class="top-bar">
+        <span>P & J</span>
+    </div>
+
+    <div class="section-header">
+
+        <h2>
+
+            CONFIRMA TU
+            ASISTENCIA
+
+        </h2>
+
+        <div class="line"></div>
+
+    </div>
+
+    <p class="lead">
+
+        Nos haría mucha ilusión contar con vuestra
+        presencia en un día tan especial.
+
+        <br><br>
+
+        Os agradeceríamos que completarais la
+        confirmación antes del 1 de marzo de 2027.
+
+    </p>
+
+    <a
+        href="https://forms.gle/V3RjQ4cf2Jcx2m3v5"
+        target="_blank"
+        class="rsvp-button">
+
+        CONFIRMAR ASISTENCIA
+
+    </a>
+
+    <p class="rsvp-note">
+
+        El formulario incluye la confirmación
+        de asistencia, acompañantes y
+        necesidades alimentarias.
+
+    </p>
+
+</section>
+
+
+
+<!-- 07 DOTS -->
+
+<section class="screen">
+
+    <div class="top-bar">
+        <span>P & J</span>
+    </div>
+
+    <div class="section-header">
+
+        <h2>
+            NUESTROS RECUERDOS
+        </h2>
+
+        <div class="line"></div>
+
+    </div>
+
+    <p class="lead">
+
+        Durante la boda estaremos utilizando
+        la app Dots Memories para recopilar
+        todos los momentos del día.
+
+    </p>
+
+    <img
+        src="img/07dots.png"
+        alt=""
+        class="dots-image">
+
+    <p class="lead">
+
+        Queremos ver nuestro gran día
+        también a través de vuestros ojos.
+
+    </p>
+
+  <div class="app-buttons">
+
+    <a
+        href="https://apps.apple.com/es/app/dots-memories-tu-historia/id6449039420"
+        target="_blank"
+        class="store-button">
+
+         App Store
+
+    </a>
+
+    <a
+        href="https://play.google.com/store/apps/details?id=social.onelife&pcampaignid=web_share"
+        target="_blank"
+        class="store-button">
+
+        ▶ Google Play
+
+    </a>
+
+</div>
+
+</section>
+
+
+<!-- 08 CIERRE -->
+
+<section class="screen ending">
+
+    <div class="ending-wrapper">
+
+        <div class="line"></div>
+
+        <h2 class="thanks">
+
+            Gracias por ser parte
+            de esta historia ♡
+
+        </h2>
+
+        <div class="line"></div>
+
+        <p>
+
+            Nos vemos muy pronto
+
+        </p>
+
+        <div class="footer-nav">
+
+            <a href="#inicio">
+                ↑ Volver al inicio
+            </a>
+
+            <a href="#confirmacion">
+                ↑ Confirmar asistencia
+            </a>
+
+            <a href="#lugar">
+                ↑ El lugar
+            </a>
+
+            <a href="#llegar">
+                ↑ Cómo llegar
+            </a>
+
+        </div>
+
+    </div>
+
+</section>
+<!-- DRESS CODE -->
+
+<div class="modal" id="dressCodeModal">
+
+    <div class="modal-content">
+
+        <h3>DRESS CODE</h3>
+
+        <p>
+
+            Queremos que os sintáis cómodos
+            y disfrutéis de la celebración.
+
+            <br><br>
+
+            El estilo es formal.
+
+            <br><br>
+
+            Los colores blancos, beige y tonos muy claros
+            están reservados únicamente para la novia.
+
+        </p>
+
+        <button id="closeDressCode">
+
+            Cerrar
+
+        </button>
+
+    </div>
+
+</div>
+
+
+<!-- PARKING -->
+
+<div class="modal" id="parkingModal">
+
+    <div class="modal-content">
+
+        <h3>PARKING</h3>
+
+        <p>
+
+            La finca dispone de aparcamiento
+            para todos los invitados.
+
+            <br><br>
+
+            Podréis acceder directamente al parking
+            siguiendo las indicaciones al llegar.
+
+        </p>
+
+        <button id="closeParking">
+
+            Cerrar
+
+        </button>
+
+    </div>
+
+</div>
+
+
+<!-- ALERGIAS -->
+
+<div class="modal" id="alergiasModal">
+
+    <div class="modal-content">
+
+        <h3>
+
+            ALERGIAS E INTOLERANCIAS
+
+        </h3>
+
+        <p>
+
+            Si tienes alguna alergia,
+            intolerancia o necesidad alimentaria,
+            indícanoslo en el formulario
+            de confirmación.
+
+        </p>
+
+        <button id="closeAlergias">
+
+            Cerrar
+
+        </button>
+
+    </div>
+
+</div>
+
+
+<!-- MÚSICA -->
+
+<div class="modal" id="musicaModal">
+
+    <div class="modal-content">
+
+        <h3>
+            MÚSICA
+        </h3>
+
+        <p>
+
+            ¿Qué canción no puede faltar
+            en nuestra boda?
+
+            <br><br>
+
+            Déjanos tu sugerencia y quizás
+            termine sonando en la pista.
+
+        </p>
+
+        <a
+            href="https://forms.gle/GXFneHHq3yfPpvv47"
+            target="_blank"
+            class="song-link">
+
+            Enviar sugerencia
+
+        </a>
+
+        <button id="closeMusica">
+
+            Cerrar
+
+        </button>
+
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
